@@ -1,0 +1,6 @@
+{
+  "name": "Rumah Ketujuh",
+  "description": "A 2002 Windows XP and Yahoo! Messenger interactive slice-of-life slow-burn romance simulation about Inose and Seok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
